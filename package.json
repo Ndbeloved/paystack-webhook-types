@@ -1,0 +1,50 @@
+{
+  "name": "paystack-webhook-types",
+  "version": "0.1.0",
+  "description": "TypeScript definitions for Paystack webhook events",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "prepublishOnly": "npm run build && npm test",
+    "docs": "typedoc src/index.ts"
+  },
+  "keywords": [
+    "paystack",
+    "webhook",
+    "types",
+    "typescript",
+    "payments",
+    "events"
+  ],
+  "author": "Erastus ND <belovederastus@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ndbeloved/paystack-webhook-types.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.6.2",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "eslint": "^9.37.0",
+    "jest": "^30.2.0",
+    "prettier": "^3.6.2",
+    "ts-jest": "^29.4.4",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typedoc": "^0.28.13",
+    "typescript": "^5.9.3"
+  }
+}
