@@ -1,4 +1,4 @@
-# @types/paystack-webhook-types
+# paystack-webhook-types
 
 TypeScript type definitions for [Paystack Webhooks](https://paystack.com/docs/payments/webhooks).  
 This package provides strongly-typed event objects for Paystack webhooks, making it easier and safer to integrate into your Node.js or TypeScript backend.
@@ -16,9 +16,9 @@ This package provides strongly-typed event objects for Paystack webhooks, making
 ## Installation
 
 ```bash
-npm install @types/paystack-webhook-types
+npm install paystack-webhook-types
 # or
-yarn add @types/paystack-webhook-types
+yarn add paystack-webhook-types
 ```
 
 ---
@@ -26,7 +26,7 @@ yarn add @types/paystack-webhook-types
 ## Usage
 
 ```ts
-import { PaystackWebhookEvent, ExtractEvent, Events } from "@types/paystack-webhook-types";
+import { PaystackWebhookEvent, ExtractEvent, Events } from "paystack-webhook-types";
 import { Request, Response } from "express";
 
 app.post("/webhook", (req: Request, res: Response) => {
